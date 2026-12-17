@@ -1,0 +1,510 @@
+# Copyright (C) 2026 ArchaTok
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-16T06:18:49+00:00\n"
+"Project-Id-Version: ArchaTok Related Posts 1.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/archatok-related-posts\n"
+"X-Domain: archatok-related-posts\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: archatok-related-posts.php:18
+#: includes/class-rpba-admin-page.php:33
+#: includes/class-rpba-admin-page.php:169
+#: includes/class-rpba-meta-box.php:42
+#: includes/class-rpba-related-posts-widget.php:30
+#: assets/js/rpba-block.js:20
+#: assets/js/rpba-block.js:88
+msgid "ArchaTok Related Posts"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: archatok-related-posts.php:19
+msgid "https://archatok.com/plugins/archatok-related-posts"
+msgstr ""
+
+#. Description of the plugin
+#: archatok-related-posts.php:20
+msgid "Show genuinely relevant posts after your content — scored matching, 4 layouts, Load More, shortcode, block and widget."
+msgstr ""
+
+#. Author of the plugin
+#: archatok-related-posts.php:22
+msgid "ArchaTok"
+msgstr ""
+
+#. Author URI of the plugin
+#: archatok-related-posts.php:23
+msgid "https://archatok.com"
+msgstr ""
+
+#: archatok-related-posts.php:61
+msgid "ArchaTok Related Posts (1.2.2) cannot be activated while the previous \"Related Posts by ArchaTok\" (1.2.1) copy is still active. Deactivate it on the Plugins screen first — all settings, widget instances and per-post selections carry over automatically."
+msgstr ""
+
+#: archatok-related-posts.php:62
+msgid "ArchaTok Related Posts — activation blocked"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:32
+msgid "ArchaTok Related Posts Settings"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:93
+msgid "ArchaTok Related Posts: cached results cleared."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:170
+msgid "Scored relevance matching with four layouts, manual control, and lightweight caching."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:185
+msgid "General"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:189
+msgid "Section Heading"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:192
+msgid "The heading displayed above the related posts."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:196
+msgid "Number of Posts"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:196
+msgid "How many posts to show at once (1–20)."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:197
+msgid "Open Links in New Tab"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:197
+msgid "Add target=\"_blank\" to all related post links."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:201
+msgid "Post Types"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:220
+msgid "Where the section can be shown and which types can appear as results."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:228
+msgid "Relevance"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:231
+msgid "Weights are relative: the weighted factors are normalized so the total score stays within 0–100 for any configuration, preserving each weight's share. Higher weight = stronger influence."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:235
+msgid "Shared Categories Weight"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:236
+msgid "Shared Tags Weight"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:237
+msgid "Title Keywords Weight"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:238
+msgid "Recency Weight"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:239
+msgid "Recency Window (days)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:239
+msgid "Newer posts score higher within this window."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:240
+msgid "Match Custom Taxonomies"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:240
+msgid "Also score shared terms from registered public custom taxonomies."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:241
+msgid "Fallback to Recent Posts"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:241
+msgid "When fewer relevant posts exist, fill with the most recent published posts."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:249
+msgid "Display"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:253
+#: assets/js/rpba-block.js:49
+msgid "Layout"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:255
+#: assets/js/rpba-block.js:53
+msgid "Grid"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:256
+#: assets/js/rpba-block.js:54
+msgid "List"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:257
+#: assets/js/rpba-block.js:55
+msgid "Compact Text"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:258
+#: assets/js/rpba-block.js:56
+msgid "Image Overlay"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:263
+msgid "Columns (Desktop)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:264
+msgid "Columns (Mobile)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:265
+msgid "Card Spacing (px)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:265
+#: includes/class-rpba-admin-page.php:266
+msgid "0 = use the stylesheet default."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:266
+msgid "Card Border Radius (px)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:270
+msgid "Thumbnail Size"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:274
+msgid "Thumbnail (150×150)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:275
+msgid "Medium (300×300)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:276
+msgid "Medium Large (768w)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:277
+msgid "Large (1024w)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:287
+msgid "Colors (empty = inherit from theme)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:289
+msgid "Accent"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:290
+msgid "Card Background"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:291
+msgid "Text"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:296
+msgid "Show Thumbnails"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:296
+msgid "Not applied to the Compact Text layout."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:297
+msgid "Show Excerpt"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:297
+msgid "Grid and List layouts only."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:298
+msgid "Show Publish Date"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:298
+msgid "Display the post publish date."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:299
+msgid "Show Author"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:299
+msgid "Display the post author name."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:300
+msgid "Show Category"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:300
+msgid "Display the first category name."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:301
+msgid "Show Reading Time"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:301
+msgid "Estimated reading time (~200 words/min, ~400 CJK chars/min)."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:309
+msgid "Placement"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:313
+msgid "Automatic Placement"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:315
+msgid "After post content"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:316
+msgid "Before post content"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:317
+msgid "Disabled (use shortcode, block or widget)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:319
+msgid "Auto-placement is skipped automatically when the shortcode or the block is already present in the post content, and it never renders inside feeds, embeds or REST responses."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:323
+msgid "Other placements:"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:325
+msgid "shortcode with optional"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:327
+msgid "attributes."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:328
+msgid "“ArchaTok Related Posts” block in the editor; “ArchaTok Related Posts” widget; per-post controls in the post editor sidebar."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:336
+msgid "Exclusions"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:340
+msgid "Excluded Post IDs"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:344
+msgid "Comma-separated post IDs that must never appear in any related posts section. Per-post exclusions are available in the post editor."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:348
+msgid "Excluded Term IDs"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:352
+msgid "Comma-separated term IDs; posts carrying any of these terms (category, tag or matched custom taxonomy) are excluded."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:360
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:364
+msgid "Enable \"Load More\" Button"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:364
+msgid "Add an AJAX-powered button to load additional related posts (deterministic, no duplicates)."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:365
+msgid "Enable Query Cache"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:365
+msgid "Cache related-post IDs and invalidate them automatically on content changes."
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:366
+msgid "Cache Lifetime (hours)"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:373
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:381
+msgid "Clear Cached Results"
+msgstr ""
+
+#: includes/class-rpba-admin-page.php:384
+msgid "Forces fresh queries on the next page load."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:59
+msgid "Load More is not available."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:69
+msgid "Session expired. Please reload the page."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:83
+msgid "Invalid post ID."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:91
+msgid "Invalid pagination offset."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:102
+msgid "Invalid pagination token."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:121
+#: includes/class-rpba-ajax.php:130
+#: includes/class-rpba-ajax.php:142
+#: includes/class-rpba-ajax.php:150
+#: includes/class-rpba-ajax.php:161
+msgid "Malformed override parameter."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:176
+msgid "Post not found."
+msgstr ""
+
+#: includes/class-rpba-ajax.php:185
+msgid "Post not available."
+msgstr ""
+
+#: includes/class-rpba-assets.php:144
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#. translators: %d: Number of newly loaded related posts.
+#: includes/class-rpba-assets.php:146
+#, php-format
+msgid "%d more related posts loaded."
+msgstr ""
+
+#: includes/class-rpba-assets.php:147
+msgid "All related posts loaded."
+msgstr ""
+
+#: includes/class-rpba-assets.php:148
+msgid "The related posts list was refreshed."
+msgstr ""
+
+#: includes/class-rpba-meta-box.php:69
+msgid "Disable related posts for this post"
+msgstr ""
+
+#: includes/class-rpba-meta-box.php:73
+msgid "Manual related posts"
+msgstr ""
+
+#: includes/class-rpba-meta-box.php:76
+msgid "Comma-separated post IDs, shown in this order before automatic matches. Only published, public posts are used."
+msgstr ""
+
+#: includes/class-rpba-meta-box.php:79
+msgid "Excluded posts"
+msgstr ""
+
+#: includes/class-rpba-meta-box.php:82
+msgid "Comma-separated post IDs that must never appear for this post."
+msgstr ""
+
+#. translators: %s: comma-separated post IDs.
+#: includes/class-rpba-meta-box.php:221
+#, php-format
+msgid "ArchaTok Related Posts: these IDs were skipped because they are not published public posts: %s"
+msgstr ""
+
+#: includes/class-rpba-related-posts-widget.php:32
+msgid "Display related posts anywhere using the ArchaTok Related Posts plugin settings."
+msgstr ""
+
+#: includes/class-rpba-related-posts-widget.php:72
+msgid "This widget uses the global settings from Settings → ArchaTok Related Posts."
+msgstr ""
+
+#. translators: %d: Estimated reading time in minutes.
+#: includes/class-rpba-renderer.php:309
+#, php-format
+msgid "%d min read"
+msgstr ""
+
+#: includes/class-rpba-renderer.php:545
+msgid "Load More"
+msgstr ""
+
+#: includes/class-rpba-settings.php:44
+msgid "Related Posts"
+msgstr ""
+
+#: assets/js/rpba-block.js:21
+msgid "Show related posts with scored matching. Uses the global plugin settings unless overridden here."
+msgstr ""
+
+#: assets/js/rpba-block.js:24
+msgid "related posts"
+msgstr ""
+
+#: assets/js/rpba-block.js:24
+msgid "recommendations"
+msgstr ""
+
+#: assets/js/rpba-block.js:41
+msgid "Number of posts"
+msgstr ""
+
+#: assets/js/rpba-block.js:52
+msgid "Default (from settings)"
+msgstr ""
+
+#: assets/js/rpba-block.js:64
+msgid "Section heading"
+msgstr ""
+
+#: assets/js/rpba-block.js:89
+msgid "Preview is available in the updated block editor. The block renders correctly on the front end."
+msgstr ""
